@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Gitar Learning App — Improved Mic & Samples</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.39/Tone.min.js"></script>
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <h1>Gitar Learning App</h1>
+      <div class="status">
+        <div id="level">Level 1</div>
+        <div id="score">Score 0</div>
+      </div>
+    </header>
+
+    <section class="content">
+      <div class="left">
+        <div class="fretboard-wrap">
+          <div class="fretboard-legend">Senar: nomor 6 (tebal) → nomor 1 (tipis)</div>
+          <div class="fretboard" id="fretboard"></div>
+        </div>
+
+        <div class="controls">
+          <button id="enableAudio">Aktifkan Audio</button>
+          <button id="playTarget">Dengar Target</button>
+          <button id="nextChord">Chord Berikut</button>
+          <button id="toggleMic">Mulai Mic</button>
+        </div>
+      </div>
+
+      <div class="right">
+        <div class="card">
+          <h2>Target Chord</h2>
+          <div id="targetChord" class="target-chord">—</div>
+          <div id="targetNotes" class="notes"> </div>
+        </div>
+
+        <div class="card">
+          <h2>Mic Visual</h2>
+          <canvas id="viz" width="320" height="90"></canvas>
+        </div>
+
+        <div class="card">
+          <h2>Progress</h2>
+          <div class="progress-bar">
+            <div id="progressFill" class="progress-fill"></div>
+          </div>
+          <div id="feedback" class="feedback">Klik "Aktifkan Audio" lalu "Mulai Mic"</div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <small>Letakkan file sampel gitar di folder ./samples/ E2,A2,D3,G3,B3,E4 untuk suara senar nyata</small>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
